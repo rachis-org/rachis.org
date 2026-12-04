@@ -1,10 +1,12 @@
----
-import { SITE } from 'astrowind:config';
-const domain = new URL(SITE.site).hostname;
----
-
+<!-- Privacy-friendly analytics by Plausible -->
 {
   import.meta.env.PROD && (
-    <script is:inline defer data-domain={domain} src="https://plausible.io/js/script.outbound-links.js" />
+    <>
+      <script is:inline async src="https://stats.rachis.org/js/pa-D8X2xWs2C9ERPEURhDXSx.js"></script>
+      <script is:inline>
+        window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+        plausible.init()
+      </script>
+    </>
   )
 }
